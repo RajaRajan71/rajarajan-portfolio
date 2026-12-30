@@ -1,78 +1,44 @@
 const stats = [
+  {
+    value: "5+",
+    title: "AI & CRM Systems",
+  },
+  {
+    value: "40%",
+    title: "Hallucination Reduction",
+  },
+  {
+    value: "<300ms",
+    title: "Biometric QC Speed",
+  },
+  {
+    value: "<3s",
+    title: "Legal RAG Latency",
+  },
+  {
+    value: "40%",
+    title: "Smaller Docker Image",
+  },
+  {
+    value: "12+",
+    title: "Indexed Legal Docs",
+  },
+];
 
-    {
-        value:"3+",
-        title:"Production AI Systems"
-    },
+export default function Stats() {
+  return (
+    <section>
+      <h2 className="title">Achievements</h2>
 
-    {
-        value:"40%",
-        title:"Hallucination Reduction"
-    },
+      <div className="stats">
+        {stats.map((item) => (
+          <div key={item.title} className="glass stat">
+            <h2>{item.value}</h2>
 
-    {
-        value:"<3s",
-        title:"Query Response"
-    },
-
-    {
-        value:"50+",
-        title:"Articles Daily"
-    },
-
-    {
-        value:"12+",
-        title:"Legal Documents"
-    },
-
-    {
-        value:"100%",
-        title:"Deployment Ready"
-    }
-
-]
-
-export default function Stats(){
-
-return(
-
-<section>
-
-<h2 className="title">
-
-Achievements
-
-</h2>
-
-<div className="stats">
-
-{stats.map((item)=>(
-
-<div
-key={item.title}
-className="glass stat"
->
-
-<h2>
-
-{item.value}
-
-</h2>
-
-<p>
-
-{item.title}
-
-</p>
-
-</div>
-
-))}
-
-</div>
-
-</section>
-
-)
-
+            <p>{item.title}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
 }
