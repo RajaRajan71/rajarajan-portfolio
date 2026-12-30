@@ -9,7 +9,7 @@ export default function Hero() {
         {/* LEFT */}
         <div className="hero-content">
           <p className="hero-tag">
-            🚀 APPLIED AI ENGINEER
+            🚀 AI ENGINEER • PYTHON & JAVA
           </p>
 
           <h1 className="hero-title">
@@ -25,13 +25,13 @@ export default function Hero() {
               sequence={[
                 "Building Production AI Systems",
                 2000,
-                "Advanced RAG Pipelines",
+                "AI Agents & Multi-Agent RAG",
                 2000,
-                "LLM Applications",
+                "Python, Java & FastAPI Backends",
                 2000,
-                "Multi-Agent AI",
+                "LLM & Multimodal Applications",
                 2000,
-                "FastAPI & Docker",
+                "Docker & Cloud Deployment",
                 2000,
               ]}
               speed={40}
@@ -41,16 +41,15 @@ export default function Hero() {
           </div>
 
           <p className="hero-description">
-            Generative AI Engineer with hands-on experience building
-            production-ready AI applications using <b>LangChain</b>,
-            <b> Llama-3</b>, <b> Gemini 2.5 Flash</b>,
-            <b> FAISS</b>, <b> ChromaDB</b>,
-            <b> FastAPI</b>, and <b> Docker</b>.
+            AI Engineer with hands-on experience building Generative AI systems,
+            LLM Agents, and RAG pipelines using <b>Python</b>, <b>Java</b>,
+            <b> LangChain</b>, <b>Llama-3</b>, <b>Gemini 2.5 Flash</b>,
+            <b> FastAPI</b>, and <b>Docker</b>.
             <br />
             <br />
-            ✅ 3+ Production AI Systems &nbsp; • &nbsp;
+            💼 Software Developer Intern @ URL Factory &nbsp; • &nbsp;
             ✅ 40% Hallucination Reduction &nbsp; • &nbsp;
-            ✅ Immediate Joiner
+            🚀 4+ Production AI Systems
           </p>
 
           <div className="hero-buttons">
