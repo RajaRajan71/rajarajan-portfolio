@@ -1,4 +1,4 @@
-import { Mail, Github, Linkedin, MapPin } from "lucide-react";
+import { Mail, Phone, Github, Linkedin, MapPin } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -23,7 +23,16 @@ export default function Contact() {
         </a>
 
         <a
-          href="https://github.com/RajaRajan71"
+          href="tel:+919715109220"
+          className="card block hover:text-sky-400"
+        >
+          <Phone className="text-sky-400 mb-4" size={28} />
+          <h3 className="!mt-0">Phone</h3>
+          <p className="subtitle mt-2">+91 97151 09220</p>
+        </a>
+
+        <a
+          href="https://github.com"
           target="_blank"
           rel="noopener noreferrer"
           className="card block hover:text-sky-400"
@@ -34,14 +43,14 @@ export default function Contact() {
         </a>
 
         <a
-          href="https://www.linkedin.com/in/rajarajan-m-ai/"
+          href="https://linkedin.com"
           target="_blank"
           rel="noopener noreferrer"
           className="card block hover:text-sky-400"
         >
           <Linkedin className="text-sky-400 mb-4" size={28} />
           <h3 className="!mt-0">LinkedIn</h3>
-          <p className="subtitle mt-2">linkedin.com/in/rajarajan-m-ai</p>
+          <p className="subtitle mt-2">linkedin.com</p>
         </a>
 
         <div className="card">
@@ -57,3 +66,4 @@ export default function Contact() {
     </section>
   );
 }
+
