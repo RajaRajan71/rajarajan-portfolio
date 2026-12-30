@@ -8,7 +8,7 @@ const projects = [
       "Multi-agent RAG pipeline for Indian legal Q&A with a citation-validation agent that verifies retrieved evidence before response generation.",
     tech: ["Llama-3", "LangChain", "FAISS", "ChromaDB", "Gradio"],
     impact: "40% Hallucination Reduction • <3s Response",
-    github: "https://github.com/RajaRajan71/LegalAI-app",
+    github: "https://github.com",
     demo: "https://huggingface.co",
   },
   {
@@ -28,7 +28,7 @@ const projects = [
       "Containerized multimodal generative AI platform processing Image, PDF, and Audio inputs using Gemini 2.5 Flash and Docker Hub releases.",
     tech: ["Gemini 2.5 Flash", "Python", "Docker", "Streamlit"],
     impact: "40% Smaller Docker Image • Multi-Input AI",
-    github: "https://github.com/RajaRajan71/multimodel_APP",
+    github: "https://github.com",
     demo: "https://streamlit.app",
   },
   {
@@ -38,7 +38,7 @@ const projects = [
       "Generative AI system that dynamically creates personalized landing pages matched to advertisement creatives using prompt engineering.",
     tech: ["LLM", "Prompt Engineering", "Python"],
     impact: "Dynamic Ad-to-Page Message Match",
-    github: "https://github.com/RajaRajan71/Ad-to-LP-Personalizer",
+    github: "https://github.com",
   },
   {
     title: "🤖 GPT-2 Fine-Tuning & Deployment",
@@ -47,7 +47,7 @@ const projects = [
       "Fine-tuned GPT-2 on a custom domain dataset with a custom tokenizer and deployed an interactive real-time Streamlit inference app.",
     tech: ["GPT-2", "Hugging Face", "Transformers", "Streamlit"],
     impact: "~30% Better Text Generation in 5 Epochs",
-    github: "https://github.com/RajaRajan71/final-project--guvi_llm",
+    github: "https://github.com",
     demo: "https://huggingface.co",
   },
 ];
@@ -70,3 +70,4 @@ export default function FeaturedProjects() {
     </section>
   );
 }
+
