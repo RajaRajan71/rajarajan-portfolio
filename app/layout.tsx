@@ -7,39 +7,29 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Rajarajan M | Applied AI Engineer",
-
+  title: "Rajarajan M | AI Engineer (Python & Java)",
   description:
-    "Portfolio of Rajarajan M specializing in Generative AI, Large Language Models, Advanced RAG, Multi-Agent AI, FastAPI and Production AI Systems.",
-
+    "Portfolio of Rajarajan M — AI Engineer building Generative AI systems, LLM Agents, Multi-Agent RAG, and Python/Java backend workflows.",
   keywords: [
     "AI Engineer",
     "Generative AI",
     "LLM",
     "LangChain",
     "RAG",
+    "AI Agents",
     "Python",
+    "Java",
     "FastAPI",
     "Docker",
     "Portfolio",
   ],
-
-  authors: [
-    {
-      name: "Rajarajan M",
-    },
-  ],
-
+  authors: [{ name: "Rajarajan M" }],
   creator: "Rajarajan M",
-
   openGraph: {
-    title: "Rajarajan M | Applied AI Engineer",
-
+    title: "Rajarajan M | AI Engineer",
     description:
-      "Applied AI Engineer building Production-ready LLM Applications.",
-
+      "AI Engineer building Production-ready LLM Applications, AI Agents, and RAG Systems.",
     type: "website",
-
     locale: "en_US",
   },
 };
@@ -50,8 +40,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={geist.className}>
+    <html lang="en" className="dark">
+      <body
+        className={`${geist.className} bg-[#050814] text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-200`}
+      >
         {children}
       </body>
     </html>
